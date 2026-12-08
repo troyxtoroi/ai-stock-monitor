@@ -26,7 +26,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 41.52，MACD 金叉，跌破 MA20(2209.75)",
-    "updated": "2026-12-08 19:04:36"
+    "updated": "2026-12-08 19:35:22"
   },
   {
     "symbol": "2408.TW",
@@ -55,7 +55,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 43.96，MACD 金叉，跌破 MA20(332.0)",
-    "updated": "2026-12-08 19:04:37"
+    "updated": "2026-12-08 19:35:22"
   },
   {
     "symbol": "2344.TW",
@@ -84,7 +84,7 @@
     "trend": "上升",
     "strength": 4,
     "signal_reason": "RSI 43.94，MACD 金叉，站上 MA20(110.71)",
-    "updated": "2026-12-08 19:04:37"
+    "updated": "2026-12-08 19:35:23"
   },
   {
     "symbol": "2337.TW",
@@ -113,7 +113,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 40.22，MACD 金叉，跌破 MA20(69.77)",
-    "updated": "2026-12-08 19:04:37"
+    "updated": "2026-12-08 19:35:23"
   },
   {
     "symbol": "6770.TW",
@@ -142,7 +142,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 44.27，MACD 金叉，跌破 MA20(52.17)",
-    "updated": "2026-12-08 19:04:37"
+    "updated": "2026-12-08 19:35:24"
   },
   {
     "symbol": "2327.TW",
@@ -171,7 +171,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 42.79，MACD 金叉，跌破 MA20(361.38)",
-    "updated": "2026-12-08 19:04:38"
+    "updated": "2026-12-08 19:35:24"
   },
   {
     "symbol": "2492.TW",
@@ -200,7 +200,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 43.43，MACD 金叉，跌破 MA20(235.03)",
-    "updated": "2026-12-08 19:04:38"
+    "updated": "2026-12-08 19:35:24"
   },
   {
     "symbol": "3026.TW",
@@ -229,7 +229,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 40.52，MACD 金叉，跌破 MA20(412.5)",
-    "updated": "2026-12-08 19:04:38"
+    "updated": "2026-12-08 19:35:25"
   },
   {
     "symbol": "6285.TW",
@@ -258,7 +258,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 49.52，MACD 金叉，站上 MA20(195.5)",
-    "updated": "2026-12-08 19:04:39"
+    "updated": "2026-12-08 19:35:25"
   },
   {
     "symbol": "2314.TW",
@@ -287,7 +287,7 @@
     "trend": "下降",
     "strength": 4,
     "signal_reason": "RSI 11.86，MACD 金叉，跌破 MA20(3.1)",
-    "updated": "2026-12-08 19:04:39"
+    "updated": "2026-12-08 19:35:25"
   },
   {
     "symbol": "3491.TWO",
@@ -316,7 +316,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 55.28，MACD 金叉，站上 MA20(1475.25)",
-    "updated": "2026-12-08 19:04:39"
+    "updated": "2026-12-08 19:35:26"
   },
   {
     "symbol": "5388.TW",
@@ -345,7 +345,7 @@
     "trend": "盤整",
     "strength": 1,
     "signal_reason": "RSI 48.11，MACD 金叉，跌破 MA20(69.35)",
-    "updated": "2026-12-08 19:04:39"
+    "updated": "2026-12-08 19:35:26"
   },
   {
     "symbol": "6271.TW",
@@ -374,7 +374,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 50.1，MACD 金叉，站上 MA20(198.4)",
-    "updated": "2026-12-08 19:04:40"
+    "updated": "2026-12-08 19:35:27"
   },
   {
     "symbol": "6568.TWO",
@@ -403,7 +403,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 41.67，MACD 金叉，跌破 MA20(103.16)",
-    "updated": "2026-12-08 19:04:40"
+    "updated": "2026-12-08 19:35:27"
   },
   {
     "symbol": "3081.TWO",
@@ -432,7 +432,7 @@
     "trend": "盤整",
     "strength": 1,
     "signal_reason": "RSI 45.37，MACD 金叉，跌破 MA20(1670.25)",
-    "updated": "2026-12-08 19:04:40"
+    "updated": "2026-12-08 19:35:27"
   },
   {
     "symbol": "3234.TWO",
@@ -461,7 +461,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 51.1，MACD 金叉，站上 MA20(120.03)",
-    "updated": "2026-12-08 19:04:41"
+    "updated": "2026-12-08 19:35:28"
   },
   {
     "symbol": "4908.TWO",
@@ -490,7 +490,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 44.29，MACD 金叉，跌破 MA20(144.18)",
-    "updated": "2026-12-08 19:04:41"
+    "updated": "2026-12-08 19:35:28"
   },
   {
     "symbol": "2409.TW",
@@ -519,7 +519,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 41.37，MACD 金叉，跌破 MA20(26.27)",
-    "updated": "2026-12-08 19:04:41"
+    "updated": "2026-12-08 19:35:29"
   },
   {
     "symbol": "3481.TW",
@@ -548,7 +548,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 43.58，MACD 金叉，跌破 MA20(34.83)",
-    "updated": "2026-12-08 19:04:42"
+    "updated": "2026-12-08 19:35:29"
   },
   {
     "symbol": "1802.TW",
@@ -577,7 +577,7 @@
     "trend": "下降",
     "strength": -2,
     "signal_reason": "RSI 44.4，MACD 死叉，跌破 MA20(65.65)",
-    "updated": "2026-12-08 19:04:42"
+    "updated": "2026-12-08 19:35:29"
   },
   {
     "symbol": "6443.TW",
@@ -606,7 +606,7 @@
     "trend": "上升",
     "strength": 1,
     "signal_reason": "RSI 47.69，MACD 金叉，跌破 MA20(25.83)",
-    "updated": "2026-12-08 19:04:42"
+    "updated": "2026-12-08 19:35:30"
   },
   {
     "symbol": "8112.TW",
@@ -635,7 +635,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 44.92，MACD 金叉，跌破 MA20(78.21)",
-    "updated": "2026-12-08 19:04:42"
+    "updated": "2026-12-08 19:35:30"
   },
   {
     "symbol": "2382.TW",
@@ -664,7 +664,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 41.65，MACD 金叉，跌破 MA20(271.15)",
-    "updated": "2026-12-08 19:04:43"
+    "updated": "2026-12-08 19:35:30"
   },
   {
     "symbol": "6669.TW",
@@ -693,7 +693,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 44.36，MACD 金叉，跌破 MA20(1535.0)",
-    "updated": "2026-12-08 19:04:43"
+    "updated": "2026-12-08 19:35:31"
   },
   {
     "symbol": "2454.TW",
@@ -722,7 +722,7 @@
     "trend": "盤整",
     "strength": 1,
     "signal_reason": "RSI 47.18，MACD 金叉，跌破 MA20(3839.75)",
-    "updated": "2026-12-08 19:04:43"
+    "updated": "2026-12-08 19:35:31"
   },
   {
     "symbol": "2317.TW",
@@ -751,7 +751,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 43.99，MACD 金叉，跌破 MA20(222.32)",
-    "updated": "2026-12-08 19:04:44"
+    "updated": "2026-12-08 19:35:32"
   },
   {
     "symbol": "3231.TW",
@@ -780,6 +780,6 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 44.61，MACD 金叉，跌破 MA20(161.75)",
-    "updated": "2026-12-08 19:04:44"
+    "updated": "2026-12-08 19:35:32"
   }
 ]
