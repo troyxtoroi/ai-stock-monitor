@@ -8,7 +8,7 @@
     "prev_close": 2110.0,
     "change": 0.0,
     "change_pct": 0.0,
-    "volume": 25142663,
+    "volume": 23894428,
     "indicators": {
       "MA5": 2146.29,
       "MA10": 2205.89,
@@ -26,7 +26,7 @@
     "trend": "盤整",
     "strength": -2,
     "signal_reason": "RSI 40.72，MACD 死叉，跌破 MA20(2177.64)",
-    "updated": "2026-12-10 22:59:26"
+    "updated": "2026-12-11 05:58:26"
   },
   {
     "symbol": "2408.TW",
@@ -37,7 +37,7 @@
     "prev_close": 313.0,
     "change": 12.0,
     "change_pct": 3.83,
-    "volume": 29038438,
+    "volume": 28829646,
     "indicators": {
       "MA5": 332.1,
       "MA10": 340.25,
@@ -55,7 +55,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 44.07，MACD 金叉，跌破 MA20(325.3)",
-    "updated": "2026-12-10 22:59:27"
+    "updated": "2026-12-11 05:58:26"
   },
   {
     "symbol": "2344.TW",
@@ -66,7 +66,7 @@
     "prev_close": 107.5,
     "change": 1.5,
     "change_pct": 1.4,
-    "volume": 80239021,
+    "volume": 80048911,
     "indicators": {
       "MA5": 112.6,
       "MA10": 113.7,
@@ -84,7 +84,7 @@
     "trend": "上升",
     "strength": 4,
     "signal_reason": "RSI 42.89，MACD 金叉，站上 MA20(108.64)",
-    "updated": "2026-12-10 22:59:27"
+    "updated": "2026-12-11 05:58:27"
   },
   {
     "symbol": "2337.TW",
@@ -95,7 +95,7 @@
     "prev_close": 65.0,
     "change": 1.4,
     "change_pct": 2.15,
-    "volume": 28242508,
+    "volume": 28164774,
     "indicators": {
       "MA5": 67.58,
       "MA10": 69.29,
@@ -113,7 +113,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 39.94，MACD 金叉，跌破 MA20(68.31)",
-    "updated": "2026-12-10 22:59:28"
+    "updated": "2026-12-11 05:58:27"
   },
   {
     "symbol": "6770.TW",
@@ -124,7 +124,7 @@
     "prev_close": 49.85,
     "change": 1.05,
     "change_pct": 2.11,
-    "volume": 44815195,
+    "volume": 44766226,
     "indicators": {
       "MA5": 50.93,
       "MA10": 52.15,
@@ -142,7 +142,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 44.23，MACD 金叉，跌破 MA20(51.49)",
-    "updated": "2026-12-10 22:59:28"
+    "updated": "2026-12-11 05:58:28"
   },
   {
     "symbol": "2327.TW",
@@ -153,7 +153,7 @@
     "prev_close": 355.5,
     "change": 12.0,
     "change_pct": 3.38,
-    "volume": 23676380,
+    "volume": 23371030,
     "indicators": {
       "MA5": 365.2,
       "MA10": 370.35,
@@ -171,7 +171,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 45.16，MACD 金叉，站上 MA20(355.98)",
-    "updated": "2026-12-10 22:59:29"
+    "updated": "2026-12-11 05:58:28"
   },
   {
     "symbol": "2492.TW",
@@ -182,7 +182,7 @@
     "prev_close": 226.0,
     "change": 10.5,
     "change_pct": 4.65,
-    "volume": 18538557,
+    "volume": 18439382,
     "indicators": {
       "MA5": 238.4,
       "MA10": 239.75,
@@ -200,7 +200,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 45.1，MACD 金叉，站上 MA20(230.28)",
-    "updated": "2026-12-10 22:59:30"
+    "updated": "2026-12-11 05:58:29"
   },
   {
     "symbol": "3026.TW",
@@ -211,7 +211,7 @@
     "prev_close": 382.5,
     "change": 9.5,
     "change_pct": 2.48,
-    "volume": 8560583,
+    "volume": 8494558,
     "indicators": {
       "MA5": 411.1,
       "MA10": 410.05,
@@ -229,7 +229,7 @@
     "trend": "上升",
     "strength": 2,
     "signal_reason": "RSI 40.69，MACD 金叉，跌破 MA20(398.0)",
-    "updated": "2026-12-10 22:59:30"
+    "updated": "2026-12-11 05:58:29"
   },
   {
     "symbol": "6285.TW",
@@ -240,7 +240,7 @@
     "prev_close": 196.5,
     "change": 14.5,
     "change_pct": 7.38,
-    "volume": 13716814,
+    "volume": 13567120,
     "indicators": {
       "MA5": 203.1,
       "MA10": 207.5,
@@ -258,7 +258,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 52.96，MACD 金叉，站上 MA20(196.82)",
-    "updated": "2026-12-10 22:59:30"
+    "updated": "2026-12-11 05:58:30"
   },
   {
     "symbol": "2314.TW",
@@ -269,7 +269,7 @@
     "prev_close": 1.83,
     "change": -0.01,
     "change_pct": -0.55,
-    "volume": 668857,
+    "volume": 660627,
     "indicators": {
       "MA5": 1.85,
       "MA10": 1.77,
@@ -287,7 +287,7 @@
     "trend": "下降",
     "strength": 4,
     "signal_reason": "RSI 11.51，MACD 金叉，跌破 MA20(2.65)",
-    "updated": "2026-12-10 22:59:31"
+    "updated": "2026-12-11 05:58:30"
   },
   {
     "symbol": "3491.TWO",
@@ -298,7 +298,7 @@
     "prev_close": 1530.0,
     "change": 25.0,
     "change_pct": 1.63,
-    "volume": 2091208,
+    "volume": 2032615,
     "indicators": {
       "MA5": 1562.0,
       "MA10": 1606.5,
@@ -316,7 +316,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 52.98，MACD 金叉，站上 MA20(1486.0)",
-    "updated": "2026-12-10 22:59:31"
+    "updated": "2026-12-11 05:58:31"
   },
   {
     "symbol": "5388.TW",
@@ -327,7 +327,7 @@
     "prev_close": 69.1,
     "change": 2.8,
     "change_pct": 4.05,
-    "volume": 2551346,
+    "volume": 2534639,
     "indicators": {
       "MA5": 69.18,
       "MA10": 69.21,
@@ -345,7 +345,7 @@
     "trend": "盤整",
     "strength": 3,
     "signal_reason": "RSI 55.69，MACD 金叉，站上 MA20(69.31)",
-    "updated": "2026-12-10 22:59:31"
+    "updated": "2026-12-11 05:58:31"
   },
   {
     "symbol": "6271.TW",
@@ -356,7 +356,7 @@
     "prev_close": 204.0,
     "change": 12.5,
     "change_pct": 6.13,
-    "volume": 4618039,
+    "volume": 4541798,
     "indicators": {
       "MA5": 207.8,
       "MA10": 209.65,
@@ -374,7 +374,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 54.62，MACD 金叉，站上 MA20(197.95)",
-    "updated": "2026-12-10 22:59:32"
+    "updated": "2026-12-11 05:58:32"
   },
   {
     "symbol": "6568.TWO",
@@ -385,7 +385,7 @@
     "prev_close": 97.1,
     "change": 0.4,
     "change_pct": 0.41,
-    "volume": 35089,
+    "volume": 34000,
     "indicators": {
       "MA5": 98.5,
       "MA10": 102.35,
@@ -403,7 +403,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 41.43，MACD 金叉，跌破 MA20(101.82)",
-    "updated": "2026-12-10 22:59:32"
+    "updated": "2026-12-11 05:58:32"
   },
   {
     "symbol": "3081.TWO",
@@ -414,7 +414,7 @@
     "prev_close": 1695.0,
     "change": -5.0,
     "change_pct": -0.29,
-    "volume": 4255391,
+    "volume": 4145721,
     "indicators": {
       "MA5": 1643.0,
       "MA10": 1631.5,
@@ -432,7 +432,7 @@
     "trend": "盤整",
     "strength": 3,
     "signal_reason": "RSI 46.52，MACD 金叉，站上 MA20(1623.75)",
-    "updated": "2026-12-10 22:59:33"
+    "updated": "2026-12-11 05:58:33"
   },
   {
     "symbol": "3234.TWO",
@@ -443,7 +443,7 @@
     "prev_close": 128.0,
     "change": 0.0,
     "change_pct": 0.0,
-    "volume": 2901226,
+    "volume": 2886521,
     "indicators": {
       "MA5": 129.5,
       "MA10": 123.65,
@@ -461,7 +461,7 @@
     "trend": "上升",
     "strength": 3,
     "signal_reason": "RSI 49.57，MACD 金叉，站上 MA20(118.63)",
-    "updated": "2026-12-10 22:59:33"
+    "updated": "2026-12-11 05:58:33"
   },
   {
     "symbol": "4908.TWO",
@@ -472,7 +472,7 @@
     "prev_close": 139.0,
     "change": 4.5,
     "change_pct": 3.24,
-    "volume": 810175,
+    "volume": 799101,
     "indicators": {
       "MA5": 139.2,
       "MA10": 141.15,
@@ -490,7 +490,7 @@
     "trend": "盤整",
     "strength": 3,
     "signal_reason": "RSI 46.28，MACD 金叉，站上 MA20(141.18)",
-    "updated": "2026-12-10 22:59:33"
+    "updated": "2026-12-11 05:58:34"
   },
   {
     "symbol": "2409.TW",
@@ -501,7 +501,7 @@
     "prev_close": 23.9,
     "change": 0.15,
     "change_pct": 0.63,
-    "volume": 67836177,
+    "volume": 67798660,
     "indicators": {
       "MA5": 24.66,
       "MA10": 25.35,
@@ -519,7 +519,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 39.58，MACD 金叉，跌破 MA20(25.78)",
-    "updated": "2026-12-10 22:59:34"
+    "updated": "2026-12-11 05:58:34"
   },
   {
     "symbol": "3481.TW",
@@ -530,7 +530,7 @@
     "prev_close": 32.8,
     "change": 0.95,
     "change_pct": 2.9,
-    "volume": 60415524,
+    "volume": 60343163,
     "indicators": {
       "MA5": 33.87,
       "MA10": 34.6,
@@ -548,7 +548,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 43.62，MACD 金叉，跌破 MA20(34.19)",
-    "updated": "2026-12-10 22:59:34"
+    "updated": "2026-12-11 05:58:34"
   },
   {
     "symbol": "1802.TW",
@@ -559,7 +559,7 @@
     "prev_close": 59.1,
     "change": 5.5,
     "change_pct": 9.31,
-    "volume": 242377376,
+    "volume": 241606746,
     "indicators": {
       "MA5": 61.52,
       "MA10": 62.9,
@@ -577,7 +577,7 @@
     "trend": "下降",
     "strength": -1,
     "signal_reason": "RSI 50.97，MACD 死叉，站上 MA20(63.9)",
-    "updated": "2026-12-10 22:59:34"
+    "updated": "2026-12-11 05:58:35"
   },
   {
     "symbol": "6443.TW",
@@ -588,7 +588,7 @@
     "prev_close": 24.45,
     "change": 0.0,
     "change_pct": 0.0,
-    "volume": 5396741,
+    "volume": 5403296,
     "indicators": {
       "MA5": 25.2,
       "MA10": 26.34,
@@ -606,7 +606,7 @@
     "trend": "盤整",
     "strength": -3,
     "signal_reason": "RSI 46.23，MACD 死叉，跌破 MA20(25.5)",
-    "updated": "2026-12-10 22:59:34"
+    "updated": "2026-12-11 05:58:35"
   },
   {
     "symbol": "8112.TW",
@@ -617,7 +617,7 @@
     "prev_close": 75.7,
     "change": 1.1,
     "change_pct": 1.45,
-    "volume": 2423192,
+    "volume": 2416441,
     "indicators": {
       "MA5": 77.06,
       "MA10": 78.23,
@@ -635,7 +635,7 @@
     "trend": "盤整",
     "strength": -3,
     "signal_reason": "RSI 45.71，MACD 死叉，跌破 MA20(77.67)",
-    "updated": "2026-12-10 22:59:35"
+    "updated": "2026-12-11 05:58:36"
   },
   {
     "symbol": "2382.TW",
@@ -646,7 +646,7 @@
     "prev_close": 268.0,
     "change": 0.0,
     "change_pct": 0.0,
-    "volume": 5953960,
+    "volume": 5895078,
     "indicators": {
       "MA5": 267.0,
       "MA10": 271.85,
@@ -664,7 +664,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 42.63，MACD 金叉，跌破 MA20(269.15)",
-    "updated": "2026-12-10 22:59:35"
+    "updated": "2026-12-11 05:58:36"
   },
   {
     "symbol": "6669.TW",
@@ -675,7 +675,7 @@
     "prev_close": 1475.0,
     "change": 5.0,
     "change_pct": 0.34,
-    "volume": 2643483,
+    "volume": 2546503,
     "indicators": {
       "MA5": 1492.0,
       "MA10": 1572.0,
@@ -693,7 +693,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 43.28，MACD 金叉，跌破 MA20(1520.75)",
-    "updated": "2026-12-10 22:59:36"
+    "updated": "2026-12-11 05:58:37"
   },
   {
     "symbol": "2454.TW",
@@ -704,7 +704,7 @@
     "prev_close": 3620.0,
     "change": 175.0,
     "change_pct": 4.83,
-    "volume": 6424226,
+    "volume": 5910297,
     "indicators": {
       "MA5": 3750.0,
       "MA10": 3850.5,
@@ -722,7 +722,7 @@
     "trend": "下降",
     "strength": 1,
     "signal_reason": "RSI 48.26，MACD 金叉，跌破 MA20(3817.75)",
-    "updated": "2026-12-10 22:59:36"
+    "updated": "2026-12-11 05:58:37"
   },
   {
     "symbol": "2317.TW",
@@ -733,7 +733,7 @@
     "prev_close": 215.5,
     "change": -2.5,
     "change_pct": -1.16,
-    "volume": 25268906,
+    "volume": 24877483,
     "indicators": {
       "MA5": 216.5,
       "MA10": 220.75,
@@ -751,7 +751,7 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 41.74，MACD 金叉，跌破 MA20(219.65)",
-    "updated": "2026-12-10 22:59:36"
+    "updated": "2026-12-11 05:58:38"
   },
   {
     "symbol": "3231.TW",
@@ -762,7 +762,7 @@
     "prev_close": 155.0,
     "change": 1.5,
     "change_pct": 0.97,
-    "volume": 16877088,
+    "volume": 16784002,
     "indicators": {
       "MA5": 158.4,
       "MA10": 162.0,
@@ -780,6 +780,6 @@
     "trend": "盤整",
     "strength": 2,
     "signal_reason": "RSI 43.22，MACD 金叉，跌破 MA20(160.12)",
-    "updated": "2026-12-10 22:59:37"
+    "updated": "2026-12-11 05:58:38"
   }
 ]
