@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-16 09:55:38",
+  "updated": "2026-12-16 19:50:22",
   "timezone": "Asia/Taipei",
   "indices": [
     {
       "symbol": "^TWII",
       "name": "台股加權指數",
-      "price": 35045.02,
+      "price": 36866.52,
       "prev_close": 36141.54,
-      "change": -1096.52,
-      "change_pct": -3.03,
-      "updated": "2026-12-16 09:55:39"
+      "change": 724.98,
+      "change_pct": 2.01,
+      "updated": "2026-12-16 19:50:23"
     },
     {
       "symbol": "^TWOII",
@@ -18,7 +18,7 @@
       "prev_close": null,
       "change": null,
       "change_pct": null,
-      "updated": "2026-12-16 09:55:40"
+      "updated": "2026-12-16 19:50:23"
     }
   ],
   "stocks_count": 27,
