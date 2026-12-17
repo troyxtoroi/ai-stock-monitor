@@ -26,7 +26,7 @@
     "trend": "下降",
     "strength": -2,
     "signal_reason": "RSI 44.24，MACD 死叉，跌破 MA20(2137.45)",
-    "updated": "2026-12-17 14:50:46"
+    "updated": "2026-12-17 20:24:44"
   },
   {
     "symbol": "2408.TW",
@@ -55,7 +55,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 46.13，MACD 金叉，站上 MA20(316.35)",
-    "updated": "2026-12-17 14:50:46"
+    "updated": "2026-12-17 20:24:44"
   },
   {
     "symbol": "2344.TW",
@@ -84,7 +84,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 49.41，MACD 金叉，站上 MA20(106.53)",
-    "updated": "2026-12-17 14:50:46"
+    "updated": "2026-12-17 20:24:44"
   },
   {
     "symbol": "2337.TW",
@@ -113,7 +113,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 42.02，MACD 金叉，跌破 MA20(65.43)",
-    "updated": "2026-12-17 14:50:47"
+    "updated": "2026-12-17 20:24:44"
   },
   {
     "symbol": "6770.TW",
@@ -142,7 +142,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 44.94，MACD 金叉，跌破 MA20(50.03)",
-    "updated": "2026-12-17 14:50:47"
+    "updated": "2026-12-17 20:24:44"
   },
   {
     "symbol": "2327.TW",
@@ -171,7 +171,7 @@
     "trend": "下降",
     "strength": 4,
     "signal_reason": "RSI 44.93，MACD 金叉，站上 MA20(348.57)",
-    "updated": "2026-12-17 14:50:47"
+    "updated": "2026-12-17 20:24:45"
   },
   {
     "symbol": "2492.TW",
@@ -200,7 +200,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 49.07，MACD 金叉，站上 MA20(224.18)",
-    "updated": "2026-12-17 14:50:48"
+    "updated": "2026-12-17 20:24:45"
   },
   {
     "symbol": "3026.TW",
@@ -229,7 +229,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 41.76，MACD 金叉，跌破 MA20(376.3)",
-    "updated": "2026-12-17 14:50:48"
+    "updated": "2026-12-17 20:24:45"
   },
   {
     "symbol": "6285.TW",
@@ -258,7 +258,7 @@
     "trend": "上升",
     "strength": 0,
     "signal_reason": "RSI 65.62，突破布林上軌（超買），MACD 金叉，站上 MA20(204.45)",
-    "updated": "2026-12-17 14:50:48"
+    "updated": "2026-12-17 20:24:45"
   },
   {
     "symbol": "2314.TW",
@@ -287,7 +287,7 @@
     "trend": "下降",
     "strength": 6,
     "signal_reason": "RSI 24.91，MACD 金叉，站上 MA20(2.02)",
-    "updated": "2026-12-17 14:50:48"
+    "updated": "2026-12-17 20:24:45"
   },
   {
     "symbol": "3491.TWO",
@@ -316,7 +316,7 @@
     "trend": "下降",
     "strength": -1,
     "signal_reason": "RSI 53.58，MACD 死叉，站上 MA20(1490.75)",
-    "updated": "2026-12-17 14:50:49"
+    "updated": "2026-12-17 20:24:46"
   },
   {
     "symbol": "5388.TW",
@@ -345,7 +345,7 @@
     "trend": "上升",
     "strength": 0,
     "signal_reason": "RSI 62.97，突破布林上軌（超買），MACD 金叉，站上 MA20(69.8)",
-    "updated": "2026-12-17 14:50:49"
+    "updated": "2026-12-17 20:24:46"
   },
   {
     "symbol": "6271.TW",
@@ -374,7 +374,7 @@
     "trend": "盤整",
     "strength": -1,
     "signal_reason": "RSI 51.71，MACD 死叉，站上 MA20(197.57)",
-    "updated": "2026-12-17 14:50:49"
+    "updated": "2026-12-17 20:24:46"
   },
   {
     "symbol": "6568.TWO",
@@ -403,7 +403,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 44.03，MACD 金叉，跌破 MA20(97.8)",
-    "updated": "2026-12-17 14:50:49"
+    "updated": "2026-12-17 20:24:46"
   },
   {
     "symbol": "3081.TWO",
@@ -432,7 +432,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 45.5，MACD 金叉，站上 MA20(1542.5)",
-    "updated": "2026-12-17 14:50:50"
+    "updated": "2026-12-17 20:24:46"
   },
   {
     "symbol": "3234.TWO",
@@ -461,7 +461,7 @@
     "trend": "盤整",
     "strength": 3,
     "signal_reason": "RSI 50.3，MACD 金叉，站上 MA20(116.71)",
-    "updated": "2026-12-17 14:50:50"
+    "updated": "2026-12-17 20:24:47"
   },
   {
     "symbol": "4908.TWO",
@@ -490,7 +490,7 @@
     "trend": "下降",
     "strength": 1,
     "signal_reason": "RSI 45.15，MACD 金叉，跌破 MA20(134.18)",
-    "updated": "2026-12-17 14:50:50"
+    "updated": "2026-12-17 20:24:47"
   },
   {
     "symbol": "2409.TW",
@@ -519,7 +519,7 @@
     "trend": "下降",
     "strength": -2,
     "signal_reason": "RSI 41.44，MACD 死叉，跌破 MA20(24.37)",
-    "updated": "2026-12-17 14:50:51"
+    "updated": "2026-12-17 20:24:47"
   },
   {
     "symbol": "3481.TW",
@@ -548,7 +548,7 @@
     "trend": "下降",
     "strength": 2,
     "signal_reason": "RSI 43.63，MACD 金叉，跌破 MA20(32.8)",
-    "updated": "2026-12-17 14:50:51"
+    "updated": "2026-12-17 20:24:47"
   },
   {
     "symbol": "1802.TW",
@@ -577,7 +577,7 @@
     "trend": "下降",
     "strength": -3,
     "signal_reason": "RSI 46.92，MACD 死叉，跌破 MA20(60.36)",
-    "updated": "2026-12-17 14:50:51"
+    "updated": "2026-12-17 20:24:47"
   },
   {
     "symbol": "6443.TW",
@@ -606,7 +606,7 @@
     "trend": "下降",
     "strength": -2,
     "signal_reason": "RSI 43.83，MACD 死叉，跌破 MA20(24.63)",
-    "updated": "2026-12-17 14:50:51"
+    "updated": "2026-12-17 20:24:48"
   },
   {
     "symbol": "8112.TW",
@@ -635,7 +635,7 @@
     "trend": "下降",
     "strength": -3,
     "signal_reason": "RSI 48.26，MACD 死叉，跌破 MA20(76.97)",
-    "updated": "2026-12-17 14:50:52"
+    "updated": "2026-12-17 20:24:48"
   },
   {
     "symbol": "2382.TW",
@@ -664,7 +664,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 47.2，MACD 金叉，站上 MA20(268.57)",
-    "updated": "2026-12-17 14:50:52"
+    "updated": "2026-12-17 20:24:48"
   },
   {
     "symbol": "6669.TW",
@@ -693,7 +693,7 @@
     "trend": "下降",
     "strength": 3,
     "signal_reason": "RSI 50.66，MACD 金叉，站上 MA20(1508.25)",
-    "updated": "2026-12-17 14:50:52"
+    "updated": "2026-12-17 20:24:48"
   },
   {
     "symbol": "2454.TW",
@@ -722,7 +722,7 @@
     "trend": "下降",
     "strength": -3,
     "signal_reason": "RSI 46.59，MACD 死叉，跌破 MA20(3717.5)",
-    "updated": "2026-12-17 14:50:53"
+    "updated": "2026-12-17 20:24:48"
   },
   {
     "symbol": "2317.TW",
@@ -751,7 +751,7 @@
     "trend": "下降",
     "strength": 1,
     "signal_reason": "RSI 46.88，MACD 金叉，跌破 MA20(216.1)",
-    "updated": "2026-12-17 14:50:53"
+    "updated": "2026-12-17 20:24:49"
   },
   {
     "symbol": "3231.TW",
@@ -780,6 +780,6 @@
     "trend": "下降",
     "strength": -2,
     "signal_reason": "RSI 36.95，MACD 死叉，跌破 MA20(156.05)",
-    "updated": "2026-12-17 14:50:53"
+    "updated": "2026-12-17 20:24:49"
   }
 ]
