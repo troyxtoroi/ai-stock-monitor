@@ -1,0 +1,20 @@
+[
+  {
+    "symbol": "^TWII",
+    "name": "台股加權指數",
+    "price": 38040.02,
+    "prev_close": 37349.67,
+    "change": 690.35,
+    "change_pct": 1.85,
+    "updated": "2026-12-24 14:30:19"
+  },
+  {
+    "symbol": "^TWOII",
+    "name": "櫃買指數",
+    "price": null,
+    "prev_close": null,
+    "change": null,
+    "change_pct": null,
+    "updated": "2026-12-24 14:30:19"
+  }
+]
