@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31 21:55:17",
+  "updated": "2027-01-01 15:23:38",
   "timezone": "Asia/Taipei",
   "indices": [
     {
@@ -9,7 +9,7 @@
       "prev_close": 39082.23,
       "change": -246.96,
       "change_pct": -0.63,
-      "updated": "2026-12-31 21:55:18"
+      "updated": "2027-01-01 15:23:39"
     },
     {
       "symbol": "^TWOII",
@@ -18,7 +18,7 @@
       "prev_close": null,
       "change": null,
       "change_pct": null,
-      "updated": "2026-12-31 21:55:19"
+      "updated": "2027-01-01 15:23:40"
     }
   ],
   "stocks_count": 27,
